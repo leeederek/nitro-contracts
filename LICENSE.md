@@ -32,7 +32,7 @@ Additional Use Grant: You may use the Licensed Work in a production environment 
 
 
 
-Change Date:          Dec 31, 2030
+Change Date:          Each commit constitutes an independent version whose Change Date occurs four years after its GitHub-recorded timestamp. The applicable Change Date for any copy is determined solely by the specific commit(s) it contains, including commits bundled within a release.
 
 Change License:       Apache License Version 2.0
 
